@@ -28,3 +28,4 @@ a-2 build databases for random names of family and villages
 1.TODO Introduction.
 a. make variables: village (population, name), family (names, numbers), zombies (numbers),
 zombies_speed, virus_activation_time.
+b. intro story
