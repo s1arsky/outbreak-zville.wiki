@@ -1,1 +1,1 @@
-Open pages UP there to see list of topics.
+Open **Pages** above  to see list of topics.
