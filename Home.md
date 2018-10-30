@@ -1,7 +1,7 @@
 ### Outbreak in Zville
 
 **Realism focused simulation of zombie outbreak in small community.**  
-**This is work of love and I will see to commit daily, keep it open source and free.**
+**This is work of love and I will see to work on it daily, keep it open source and free.**
 
 =================================================================================  
 Outbreak in Zville in one sentence is: **"What will really happen if zombie  
