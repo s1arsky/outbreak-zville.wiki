@@ -37,6 +37,9 @@ Depending on development progress abstract part will decrease and
 factors and in more detailed manner will be considered to 
 equations._
 
+Check progress of development here:
+[toward v0.2](https://github.com/jaggiJ/outbreak_zville/projects/1)
+
 **Other interesting resources:**
 
 [Mathematical Modelling of Zombies](https://www.amazon.co.uk/Mathematical-Modelling-Zombies-Robert-Smith/dp/0776622102)  
