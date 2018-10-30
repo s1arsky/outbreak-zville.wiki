@@ -1,2 +1,2 @@
-Section moved into v0.2 Project section.
+Section moved "into v0.2":https://github.com/jaggiJ/outbreak_zville/projects/1 Projects section.
 
