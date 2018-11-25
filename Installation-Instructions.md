@@ -20,7 +20,12 @@ OR
 AND
 #./start_zville.py
 ```  
-**building python 3.7 from source to run zville:**
+**Building python 3.7 from source to run zville:**  
+
+    You can build python3.7 even if you have other python installed.  
+    You will install it with #sudo make altinstall, and then use command python3.7 to call this version.
+    If that will be your only python on system then use #sudo make install, instead.  
+
 ```
 #sudo apt-get update
 #sudo apt-get install libffi-dev libssl-dev
@@ -29,17 +34,12 @@ AND
 #cd Python-3.7.1/
 #./configure
 #make
+#sudo make altinstall
 #git clone https://github.com/jaggiJ/outbreak_zville.git
 #cd outbreak_zville
-#../python start_zville.py
-[...]
-If you want to install python3.7 into system as primary or alt python:
-#cd ..
-#sudo make altinstall (to make it alternative python relative to one already installed)
-OR
-#sudo make install (to make it your primary python)
+#python3.7 start_zville.py  
 ```
-**virtual environment for outbreak-zville**
+**Virtual environment for outbreak-zville**
 ```
 #sudo apt-get update
 #sudo apt-get install --upgrade pip
@@ -54,5 +54,5 @@ OR
 [...]
 #deactivate
 ```
-Problems with running game ? Report here -> [Installation issues](https://github.com/jaggiJ/outbreak_zville/issues/9)  
+Problems with running simulation ? Report here -> [Installation issues](https://github.com/jaggiJ/outbreak_zville/issues/9)  
 or email me jagged93@gmail.com
