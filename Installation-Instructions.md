@@ -34,6 +34,7 @@ AND
 #../python start_zville.py
 [...]
 If you want to install python3.7 into system as primary or alt python:
+#cd ..
 #sudo make altinstall (to make it alternative python relative to one already installed)
 OR
 #sudo make install (to make it your primary python)
