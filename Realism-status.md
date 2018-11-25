@@ -5,4 +5,4 @@ Zombie virus type: Romero's LH (latency happy).
 Simulation uses probablilities assumptions to calculate likely outcome.  
 Current assumption state is:
 
-you wish
+soon
