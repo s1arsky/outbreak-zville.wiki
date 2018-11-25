@@ -30,7 +30,8 @@ AND
 #./configure
 #make
 #git clone https://github.com/jaggiJ/outbreak_zville.git
-#./python outbreak_zville/start_zville.py
+#cd outbreak_zville
+#../python start_zville.py
 [...]
 If you want to install python3.7 into system as primary or alt python:
 #sudo make altinstall (to make it alternative python relative to one already installed)
