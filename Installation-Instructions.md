@@ -1,8 +1,8 @@
 **Outbreak-Zville requres python3.6 or higher**
 
-**WINDOWS:**  
-**[download]() self-extracting archive, unpack and run zville021.exe:**  
-hash:
+**WINDOWS [7, 8, 10]:**  
+**[download](https://ufile.io/fs8ee) self-extracting archive, unpack and run zville021.exe:**  
+hash: SHA256: 5c389f702677bc580d7bfdef3d85c42159d1298962f88a737e01e311207b2cd9
 
 1. [Download](https://www.python.org/downloads/) and install python 3.7.1+ Standard installation is OK.
 2. [Download](https://github.com/jaggiJ/outbreak_zville/archive/master.zip) and unzip outbreak_zville using [7zip](https://www.7-zip.org/).
