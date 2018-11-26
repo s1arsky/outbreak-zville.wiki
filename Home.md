@@ -10,11 +10,8 @@ Outbreak in Zville in one sentence is: **"What will really happen if zombie
 Check your chances with random or custom conditions and  
 watch as death unfolds and things get screwed. 
 
-**Current release status v0.1**
-(CommandLineInterface now but I plan on data visualisation at least in form of 
- statistical charts). In current stage of development, the simulation is just `attack of user 
- defined amount of zombies on user determined size of family and code is running to outcome at soon 
- user determined speed. `
+**Current release status v0.21**
+[features here](https://github.com/jaggiJ/outbreak_zville/projects/1)
 
 **Big picture for future:**  
 (just a rough sketch and vision. Don't hold me on my words later LOL) 
@@ -38,7 +35,7 @@ factors and in more detailed manner will be considered to
 equations._
 
 Check progress of development here:
-[toward v0.2](https://github.com/jaggiJ/outbreak_zville/projects/1)
+[toward v0.22](https://github.com/jaggiJ/outbreak_zville/projects/1)
 
 **Other interesting resources:**
 
