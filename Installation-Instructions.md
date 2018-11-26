@@ -3,7 +3,7 @@
 **WINDOWS [7, 8, 10]:**  
 
 **[download](https://github.com/jaggiJ/outbreak_zville/releases/download/v0.21/zville021.exe) self-extracting archive, unpack and run zville021.exe:**  
-hash: SHA256: 5c389f702677bc580d7bfdef3d85c42159d1298962f88a737e01e311207b2cd9  
+SHA256: 5c389f702677bc580d7bfdef3d85c42159d1298962f88a737e01e311207b2cd9  
 
 **Alternatively**, if you want to work with source files on windows:
 1. [Download](https://www.python.org/downloads/) and install python 3.7.1+ Standard installation is OK.
@@ -11,6 +11,18 @@ hash: SHA256: 5c389f702677bc580d7bfdef3d85c42159d1298962f88a737e01e311207b2cd9
 3. Double click __start_zville.py__ to run simulation.
 
 **LINUX:**
+
+[download](https://github.com/jaggiJ/outbreak_zville/releases/download/v0.21/zville-v021.tar.gz) **stand-alone binary zville-v021.tar.gz**  
+SHA256: bf3c3e2ed40c56c80caebc4ebce2b870f6ad32f68fee4a1f0aab60c55f26b042  
+```
+$wget https://github.com/jaggiJ/outbreak_zville/releases/download/v0.21/zville-v021.tar.gz
+$tar -xzfv zville-v021.tar.gz
+$cd zville-v021  
+$./start_zville**  
+```
+
+**Python3.6+ users:**
+
 ```
 #git clone https://github.com/jaggiJ/outbreak_zville.git
 #cd outbreak_zville
@@ -20,7 +32,8 @@ OR
 AND
 #./start_zville.py
 ```  
-**Building python 3.7 from source to run zville:**  
+**No correct python version?  
+build python 3.7 from source:**  
 
     You can build python3.7 even if you have other python installed.  
     You will install it with #sudo make altinstall, and then use command python3.7 to call this version.
@@ -39,7 +52,11 @@ AND
 #cd outbreak_zville
 #python3.7 start_zville.py  
 ```
-**Virtual environment for outbreak-zville**
+if `$python3.7` doesn't work after build, try...  
+`$sudo cp libpython3.7m.so.1.0 /usr/lib`  
+
+**Run zville system independent ?  
+Virtual environment for outbreak-zville**
 ```
 #sudo apt-get update
 #sudo apt-get install --upgrade pip
@@ -47,7 +64,7 @@ AND
 #mkdir zville
 #cd zville
 #git clone https://github.com/jaggiJ/outbreak_zville.git
-#virtualenv -p /home/user/Downloads/Python3.7.1/python venv3.7.1
+#virtualenv -p python3.7 venv3.7.1
 #venv3.7.1/bin/activate
 #cd outbreak_zville
 #python start_zville.py
