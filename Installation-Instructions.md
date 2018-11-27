@@ -1,4 +1,5 @@
-**Outbreak-Zville requres python3.6 or higher**
+**Outbreak-Zville-v0.21 release version requres python3.6 or higher,  
+current master branch has full 2.7+ compatibility**
 
 **WINDOWS [7, 8, 10]:**  
 
@@ -21,18 +22,18 @@ $cd zville-v021
 $./start_zville**  
 ```
 
-**Python3.6+ users:**
+**Python2.7+ users:**
 
 ```
 #git clone https://github.com/jaggiJ/outbreak_zville.git
 #cd outbreak_zville
-#python3 start_zville.py 
+#python start_zville.py 
 OR 
 #sudo chmod +x start_zville.py 
 AND
 #./start_zville.py
 ```  
-**No correct python version?  
+**No correct python version for zville-v0.21?  
 build python 3.7 from source:**  
 
     You can build python3.7 even if you have other python installed.  
