@@ -1,14 +1,7 @@
 Outbreak Zville is realistic simulation of zombie virus spread in village settings.  
 Simulation predicts that it takes around one hour for zombie virus to wipe out a village of size 200-2500. 
  
-When I saw what I typed below... I grabbed my own head. I admit its hell for me to understand my own code... 
-I mean it works like a charm and is consistent but to understand it and remember what is what ... ehh  
-I will rewrite whole simulation as v0.3 :  
-- with more accessible code layout (algorithm, status update, screen update)
-- designed properly ( design first, coding next - not other way)  
-- using Object Oriented Programming, custom classes maybe will make it easier
-- accessible user interface (I plan pysimplegui windows for now, but ultimately this is meant to be online web sim)
-- better documented, I hope  
+I am not going work on realism of v0.2x more because I will rewrite whole code and make new algorithms.
 
 Zombie virus type: Romero's LH (latency happy).
 ```
