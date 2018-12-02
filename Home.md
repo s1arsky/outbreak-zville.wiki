@@ -1,38 +1,18 @@
-### Outbreak in Zville
+### Outbreak in Zville - FUTURE ?
 
-**Realism focused simulation of zombie outbreak in small community.**  
-**This is work of love and I will see to develop it daily, keep it open source and free.**
+Three scopes are considered for outbreak-zville: 
 
-=================================================================================  
-Outbreak in Zville in one sentence is: **"What will really happen if zombie  
- outbreak strike an isolated** village ?"    
- Are your village and your family prepared for zombie apocalipse ?   
-Check your chances with random or custom conditions and  
-watch as death unfolds and things get screwed. 
+1. Personal human experience and psychology in face of distaster. e.g family vs zombies.
+Insight from robust and detailed simulation of instances of zombie-virus will serve as foundation for more abstract models below.
+2. Well tested, reliable small model. e.g. zombie virus in isolated village.
+3. Abstract models of large scale zombie-outbreaks e.g region-nation-world
 
-**Current release status v0.21**
-[features here](https://github.com/jaggiJ/outbreak_zville/projects/1)
+It is planned to be massive online multiplayer simulation. First: realistic and then: entertaining. Work on entertaining portion should have a leash of not affecting integrity of realism, at all.
+Therefore, it cannot be profit driven, yet it must be sustainable. To handle that dilemma I consider
+GUMO and CyFET as potential solutions for production-ready product.
 
-**Big picture for future:**  
-(just a rough sketch and vision. Don't hold me on my words later LOL) 
-
-_Simulation of epidemy in contained area of small village. Virus turns humans into zombies that 
-attack each other. 
-Those event are watched from perspective of some family member as they unfold. 
-Some interaction may be possible but primarily it is designed as simulation running to resolution 
-under different predetermined conditions. User will define starting conditions and simulation will 
-just run to its resolution by determined speed. This is going to be REALISTIC simulation so no game 
-oriented rather watching HOW things die under isolated viral outbreak (military will isolate area 
-waiting for approval to go nuke with it). This may be depressing that everybody gonna die but hey, 
-what about dying as hero ? Though I do think of adding some experience where user can influence odds 
-of one just person based on his experience with running simulation. 
-Part of simulation will be abstract and part will be based on 
-detailed AI decision making from perspective of one family. This 
-is where the simulation go personal so I hope not boring. 
-Depending on development progress abstract part will decrease and
-"sophisticated" AI will be taking over simplifications. More 
-factors and in more detailed manner will be considered to 
-equations._
+Bridging realism with entertainment - [GUMO](https://gist.github.com/jaggiJ/98af7f1f555522d8c9c58c02f3992028) - God-User Multiplayer Online  
+[CyFET](https://gist.github.com/jaggiJ/21431ff684c07f5d3641e95ec5d22aef), (CFT- Customer Feedback Tailored) - reward model for non physical assets
 
 Check progress of development here:
 [toward v0.22](https://github.com/jaggiJ/outbreak_zville/projects/1)
