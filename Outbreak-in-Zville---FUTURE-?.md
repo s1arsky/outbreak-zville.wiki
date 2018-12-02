@@ -1,5 +1,3 @@
-### Outbreak in Zville - FUTURE ?
-
 Three scopes are considered for outbreak-zville: 
 
 1. Personal human experience and psychology in face of distaster. e.g family vs zombies.
