@@ -1,5 +1,5 @@
-**Outbreak-Zville-v0.21 release version requres python3.6 or higher,  
-current master branch has full 2.7+ compatibility**
+**Outbreak-Zville-v0.21+ release version requires python3.6+
+current master branch has full python3 compatibility**
 
 **WINDOWS [7, 8, 10]:**  
 
@@ -11,27 +11,12 @@ SHA256: 5c389f702677bc580d7bfdef3d85c42159d1298962f88a737e01e311207b2cd9
 2. [Download](https://github.com/jaggiJ/outbreak_zville/archive/master.zip) and unzip outbreak_zville using [7zip](https://www.7-zip.org/).
 3. Double click __start_zville.py__ to run simulation.
 
-**LINUX: [currently broken]**
-
-[download](https://github.com/jaggiJ/outbreak_zville/releases/download/v0.21/zville-v021.tar.gz) **stand-alone binary zville-v021.tar.gz**  
-SHA256: bf3c3e2ed40c56c80caebc4ebce2b870f6ad32f68fee4a1f0aab60c55f26b042  
-```
-$wget https://github.com/jaggiJ/outbreak_zville/releases/download/v0.21/zville-v021.tar.gz
-$tar -xzfv zville-v021.tar.gz
-$cd zville-v021  
-$./start_zville**  
-```
-
-**Python2.7+ users:**
+**LINUX:**  
 
 ```
-#git clone https://github.com/jaggiJ/outbreak_zville.git
-#cd outbreak_zville
-#python start_zville.py 
-OR 
-#sudo chmod +x start_zville.py 
-AND
-#./start_zville.py
+$git clone https://github.com/jaggiJ/outbreak-zville.git
+$cd outbreak_zville
+$python3 start_zville.py 
 ```  
 **No correct python version for zville-v0.21?  
 build python 3.7 from source:**  
