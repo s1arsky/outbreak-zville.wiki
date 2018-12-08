@@ -1,8 +1,9 @@
-Outbreak Zville is realistic simulation of zombie virus spread in village settings.  
-Simulation predicts that it takes around one hour for zombie virus to wipe out a village of size 200-2500. 
+Outbreak Zville is on its way to be realistic simulation of zombie virus spread.  
+Current status of simulation predicts, that it takes around one hour for zombie virus  
+to claim a village of size 200-2500. 
  
-I am not going work on realism of v0.2x more because I will rewrite whole code and make new algorithms.  
-Though... I am adding an options to v0.22 that will enable tweaks for some of below statistics.
+I am not going work more on realism of v0.2x more because I will rewrite whole code and make new algorithms.  
+Though... I am adding an options to v0.22 that will enable tweaks for some 'realism' related statistics.
 
 Zombie virus type: Romero's LH (latency happy).
 ```
@@ -12,11 +13,13 @@ virus spread algorithm:
 
 zombie speed = 3.22 kmh:ref:start_zville:200
 average distance between each home = 25m::ref:start_zville.py:206
-delay factor = 4  # average speed is divided by that number to account for obstacles like: need to shatter defences in home
+delay factor = 4  # average speed is divided by that number to account for obstacles like: need to shatter  
+                  # defences in home
                   # e.g zombie-average-speed =  0.805 kmh (115s between attacks: 25m distance
 
     zombie have to go 25 meters in order to carry out next attack:ref:start_zville.py:206
-    time it takes is 23 rounds (115s): 25meters distance / (zombie-speed-per-round / obstacle factor) -> (4.45/4)  -> round-up(25/1.11) = 23 rounds
+    time it takes is 23 rounds (115s): 25meters distance / (zombie-speed-per-round / obstacle factor) ->  
+                                       (4.45/4)  -> round-up(25/1.11) = 23 rounds
 
 minimum amount of zombies to attack house = 1 + 3 per cell:ref:zville.py:326
 amount of villagers defending per house = (population / healthy cells * attacked cells) = ~4
