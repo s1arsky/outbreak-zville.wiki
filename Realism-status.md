@@ -2,7 +2,8 @@ Outbreak Zville is on its way to be realistic simulation of zombie virus spread.
 Current status of simulation predicts, that it takes around one hour for zombie virus  
 to claim a village of size 200-2500. 
  
-I am working to add options to v0.22 that will enable tweaks for some 'realism' related statistics.
+I am working to add options to v0.22 that will enable tweaks for some 'realism'  
+related statistics.
 
 Zombie virus type: Romero's LH (latency happy).
 ```
@@ -12,17 +13,19 @@ virus spread algorithm:
 
 zombie speed = 3.22 kmh:ref:start_zville:200
 average distance between each home = 25m::ref:start_zville.py:206
-delay factor = 4  # average speed is divided by that number to account for obstacles like: need to shatter  
-                  # defences in home
-                  # e.g zombie-average-speed =  0.805 kmh (115s between attacks: 25m distance
+delay factor = 4  # average speed is divided by that number to account for obstacles 
+                  # like: need to shatter defences in home
+                  # e.g zombie-average-speed =  0.805 kmh (115s between attacks: 
+                  # 25m distance
 
     zombie have to go 25 meters in order to carry out next attack:ref:start_zville.py:206
-    time it takes is 23 rounds (115s): 25meters distance / (zombie-speed-per-round / obstacle factor) ->  
-                                       (4.45/4)  -> round-up(25/1.11) = 23 rounds
+    time it takes is 23 rounds (115s): 25meters distance / 
+    (zombie-speed-per-round / obstacle factor) -> (4.45/4)  -> round-up(25/1.11) = 23 rounds
 
 minimum amount of zombies to attack house = 1 + 3 per cell:ref:zville.py:326
 amount of villagers defending per house = (population / healthy cells * attacked cells) = ~4
-            :ref:zville.py:338, 509  # grid is tailored to population size ensuring minimum 4 humans per cell,
+            :ref:zville.py:338, 509  # grid is tailored to population size ensuring minimum 
+             4 humans per cell,
 
 fight rooster:
 zombies = all of them
@@ -31,29 +34,36 @@ defenders = 4 * number-of-homes-attacked-this-time
 
 general fight() algorithm:
 
-- infection time: 60s (wounded victim turns to zombie immediately when infection time is up,
-                       infected human functions like normal):ref:zville.py:380-427
+- infection time: 60s (wounded victim turns to zombie immediately when infection time 
+                  is up, infected human functions like normal):ref:zville.py:380-427
 
 - 1zombie-1human odds per 5s fight round():
-    65% both survive, 15% zombie pulped, 20% human die-new-zombie-raise, 40% human infected:ref-zville.py:361-433
+    65% both survive, 15% zombie pulped, 20% human die-new-zombie-raise, 40% human 
+    infected:ref-zville.py:361-433
 
 family_fight() algorithm:
 
-- family is attacked next round after its grid tile is claimed by infected. If they survive the attack
-    they keep fighting next wave each time after villagers-zombies fight is calculated.
+- family is attacked next round after its grid tile is claimed by infected. If they 
+  survive the attack they keep fighting next wave each time after villagers-zombies 
+  fight is calculated.
 
 - zombie-human survival per fight round():
-    chances are slightly favoring family since zombie power for a round is 4-9 and family power is
-    3-11. Difference in power is applied as damage.
+    chances are slightly favoring family since zombie power for a round is 4-9 and 
+    family power is 3-11. Difference in power is applied as damage.
 
     Details:
-    Zombie attacks random family member. His power is 3+k6roll compared with human power (2-5)+k6roll.
-    Power difference number is amount to be removed from loser's HP. HP <= 0 removes from fight as dead/pulped.
-    Fight goes on each round until all members of opposing team are removed. No infection implemented, but also no
-    aim to head needed.
+    Zombie attacks random family member. His power is 3+k6roll compared with human 
+    power (2-5)+k6roll.
+    Power difference number is amount to be removed from loser's HP. HP <= 0 removes 
+    from fight as dead/pulped.
+    Fight goes on each round until all members of opposing team are removed. 
+    No infection implemented, but also no aim to head needed.
 
-    1. zombie stats (3 power, 6 HP):ref:zville.py:75, human stats (2-5 power, 2*power HP):ref:zville.py:265
+    1. zombie stats (3 power, 6 HP):ref:zville.py:75, human stats (2-5 power, 2*power 
+       HP):ref:zville.py:265
     2. each zombie attacks random family character
-    3. power struggle number:=A-B, A=(zombie: 3+random(1,6)), B=(human: pregenerated(2,5) + random(1,6))
-    4. HP change = absolute_number(A-B), applied to: min(A,B), if HP<=0 -> dead/pulped
+    3. power struggle number:=A-B, A=(zombie: 3+random(1,6)), B=(human: 
+       pregenerated(2,5) + random(1,6))
+    4. HP change = absolute_number(A-B), applied to: min(A,B), if 
+       HP<=0 -> dead/pulped
 ```
