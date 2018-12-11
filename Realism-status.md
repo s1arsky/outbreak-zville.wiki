@@ -18,14 +18,16 @@ delay factor = 4  # average speed is divided by that number to account for obsta
                   # e.g zombie-average-speed =  0.805 kmh (115s between attacks: 
                   # 25m distance
 
-    zombie have to go 25 meters in order to carry out next attack:ref:start_zville.py:206
+    zombie have to go 25 meters in order to carry out next attack
+    :ref:start_zville.py:206
     time it takes is 23 rounds (115s): 25meters distance / 
-    (zombie-speed-per-round / obstacle factor) -> (4.45/4)  -> round-up(25/1.11) = 23 rounds
+    (zombie-speed-per-round / obstacle factor) -> (4.45/4)  -> round-up(25/1.11) = 
+    23 rounds
 
 minimum amount of zombies to attack house = 1 + 3 per cell:ref:zville.py:326
-amount of villagers defending per house = (population / healthy cells * attacked cells) = ~4
-            :ref:zville.py:338, 509  # grid is tailored to population size ensuring minimum 
-             4 humans per cell,
+    amount of villagers defending per house = (population / healthy cells * attacked 
+    cells) = ~4 :ref:zville.py:338, 509  # grid is tailored to population size 
+    ensuring minimum 4 humans per cell,
 
 fight rooster:
 zombies = all of them
