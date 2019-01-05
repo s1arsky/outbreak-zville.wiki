@@ -5,13 +5,6 @@ Insight from robust and detailed simulation of instances of zombie-virus will se
 2. Well tested, reliable small model. e.g. zombie virus in isolated village.
 3. Abstract models of large scale zombie-outbreaks e.g region-nation-world
 
-It is planned to be massive online multiplayer simulation. First: realistic and then: entertaining. Work on entertaining portion should have a leash of not affecting integrity of realism, at all.
-Therefore, it cannot be profit driven, yet it must be sustainable. To handle that dilemma I consider
-GUMO and CyFET as potential solutions for production-ready product.
-
-Bridging realism with entertainment - [GUMO](https://gist.github.com/jaggiJ/98af7f1f555522d8c9c58c02f3992028) - God-User Multiplayer Online  
-[CyFET](https://gist.github.com/jaggiJ/21431ff684c07f5d3641e95ec5d22aef), (CFT- Customer Feedback Tailored) - reward model for non physical assets
-
 Check progress of development here:
 [toward v0.22](https://github.com/jaggiJ/outbreak_zville/projects/1)
 
