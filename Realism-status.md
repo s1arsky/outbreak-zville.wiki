@@ -1,9 +1,5 @@
-Outbreak Zville is on its way to be realistic simulation of zombie virus spread.  
 Current status of simulation predicts, that it takes around one hour for zombie virus  
 to claim a village of size 200-2500. 
- 
-I am working to add options to v0.22 that will enable tweaks for some 'realism'  
-related statistics.
 
 Zombie virus type: Romero's LH (latency happy).
 ```
